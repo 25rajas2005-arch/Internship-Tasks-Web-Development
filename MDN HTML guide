@@ -1,5 +1,0 @@
-MDN HTML guide:
-https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Your_first_website/Creating_the_content?utm_source=chatgpt.com
-
-Explanation :
-HTML (HyperText Markup Language) is used to create the structure of web pages. HTML tags are keywords enclosed in angle brackets, such as <escape><h1></escape> and <escape><p></escape>, which define different elements on a webpage. HTML attributes provide additional information about elements, such as the src attribute in an image tag or the href attribute in a link. Semantic elements are meaningful HTML tags that describe the purpose of their content. Examples include <escape><header></escape>, <escape><nav></escape>, <escape><section></escape>, and <escape><footer></escape>. They make websites easier to understand, maintain, and accessible to users and search engines.
